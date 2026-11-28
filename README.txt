@@ -1,0 +1,2 @@
+DASTAAN — Build 1
+Unzip. On a computer with Python, open a terminal in this folder and run python -m http.server 8000. Open http://localhost:8000. For iPhone installation, deploy the folder to an HTTPS static host, open its URL in Safari, tap Share > Add to Home Screen. No API key needed. Data stays in browser localStorage; export backups regularly. AI, automatic memory, live canon, streaming, and secure backend are not implemented. Manual rewind retains manual memories. Browser and iPhone testing still required.
